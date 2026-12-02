@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.1.5 (2026-12-02)
+
+### Other
+
+- README updates.
+- Type description updates.
+
+Documentation: https://docs.teaflask.com/steep
+
+
 ## 0.1.4 (2026-11-04)
 
 ### Other

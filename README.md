@@ -17,7 +17,7 @@
 
 ## Install
 
-You need a Steep key from the Steep keys page in the [dashboard](https://app.teaflask.com/). Teaflask accepts a key only from the sites (origins) you allow on it.
+You need a Steep key from the Keys section of the Steep page in the [dashboard](https://app.teaflask.com/). Teaflask accepts a key only from the sites (origins) you allow on it.
 
 ### npm
 
